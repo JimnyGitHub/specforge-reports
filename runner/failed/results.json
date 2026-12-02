@@ -19,21 +19,21 @@
       "type" : "click",
       "status" : "PASSED",
       "code" : null,
-      "durationMs" : 82
+      "durationMs" : 63
     }, {
       "stepOrdinal" : 1,
       "operationOrdinal" : 1,
       "type" : "assertText",
       "status" : "PASSED",
       "code" : null,
-      "durationMs" : 190
+      "durationMs" : 195
     }, {
       "stepOrdinal" : 2,
       "operationOrdinal" : 0,
       "type" : "assertCount",
       "status" : "FAILED",
       "code" : "ASSERTION_MISMATCH",
-      "durationMs" : 1502
+      "durationMs" : 1501
     } ],
     "code" : null
   } ]
