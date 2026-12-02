@@ -12,14 +12,14 @@
       "type" : "navigate",
       "status" : "PASSED",
       "code" : null,
-      "durationMs" : 30
+      "durationMs" : 22
     }, {
       "stepOrdinal" : 1,
       "operationOrdinal" : 0,
       "type" : "click",
       "status" : "PASSED",
       "code" : null,
-      "durationMs" : 52
+      "durationMs" : 55
     }, {
       "stepOrdinal" : 1,
       "operationOrdinal" : 1,
@@ -33,7 +33,7 @@
       "type" : "assertCount",
       "status" : "FAILED",
       "code" : "ASSERTION_MISMATCH",
-      "durationMs" : 1502
+      "durationMs" : 1501
     } ],
     "code" : null
   } ]
