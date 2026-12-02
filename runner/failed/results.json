@@ -12,21 +12,21 @@
       "type" : "navigate",
       "status" : "PASSED",
       "code" : null,
-      "durationMs" : 25
+      "durationMs" : 33
     }, {
       "stepOrdinal" : 1,
       "operationOrdinal" : 0,
       "type" : "click",
       "status" : "PASSED",
       "code" : null,
-      "durationMs" : 61
+      "durationMs" : 86
     }, {
       "stepOrdinal" : 1,
       "operationOrdinal" : 1,
       "type" : "assertText",
       "status" : "PASSED",
       "code" : null,
-      "durationMs" : 189
+      "durationMs" : 188
     }, {
       "stepOrdinal" : 2,
       "operationOrdinal" : 0,
