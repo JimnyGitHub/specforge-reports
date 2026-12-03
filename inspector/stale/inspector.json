@@ -23,7 +23,7 @@
   } ],
   "history" : [ {
     "relation" : "STALE_PLAN",
-    "recordedAt" : "2026-12-03T08:29:12.421635737Z",
+    "recordedAt" : "2026-12-03T08:42:21.632158064Z",
     "link" : {
       "feature" : "billing.feature",
       "sourceSha256" : "c145eefa982c43ad71fa37bcdea32731d93d21788f4f8f1a183e509edd986dd6",
