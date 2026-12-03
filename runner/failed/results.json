@@ -19,14 +19,14 @@
       "type" : "click",
       "status" : "PASSED",
       "code" : null,
-      "durationMs" : 60
+      "durationMs" : 55
     }, {
       "stepOrdinal" : 1,
       "operationOrdinal" : 1,
       "type" : "assertText",
       "status" : "PASSED",
       "code" : null,
-      "durationMs" : 182
+      "durationMs" : 187
     }, {
       "stepOrdinal" : 2,
       "operationOrdinal" : 0,
