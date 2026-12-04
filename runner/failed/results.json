@@ -12,14 +12,14 @@
       "type" : "navigate",
       "status" : "PASSED",
       "code" : null,
-      "durationMs" : 28
+      "durationMs" : 27
     }, {
       "stepOrdinal" : 1,
       "operationOrdinal" : 0,
       "type" : "click",
       "status" : "PASSED",
       "code" : null,
-      "durationMs" : 63
+      "durationMs" : 65
     }, {
       "stepOrdinal" : 1,
       "operationOrdinal" : 1,
